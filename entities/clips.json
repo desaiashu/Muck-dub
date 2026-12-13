@@ -1,0 +1,3040 @@
+{
+  "zaaa": {
+    "id": "zaaa",
+    "trackId": "taa",
+    "name": "Muck v2 Kick",
+    "startBeat": 16.0,
+    "lengthBeats": 112.0,
+    "offsetBeats": 16.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/Muck v2 Kick.aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 2304000,
+      "timeStretchMode": "Signalsmith",
+      "sourceBpm": 120.0,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.015625
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0,
+      "pitchSemitones": 1.785
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 3.89708734,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 64.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.06669999659061432,
+      "mode": "sixteenth"
+    }
+  },
+  "zaab": {
+    "id": "zaab",
+    "trackId": "taa",
+    "name": "Muck v2 Kick",
+    "startBeat": 160.0,
+    "lengthBeats": 184.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/Muck v2 Kick.aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 2304000,
+      "timeStretchMode": "Signalsmith",
+      "sourceBpm": 120.0,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.015625
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0,
+      "pitchSemitones": 1.79
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 3.89708734,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.008133272977022977,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 64.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zaac": {
+    "id": "zaac",
+    "trackId": "taa",
+    "name": "Muck v2 Kick",
+    "startBeat": 416.0,
+    "lengthBeats": 256.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/Muck v2 Kick.aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 2304000,
+      "timeStretchMode": "Signalsmith",
+      "sourceBpm": 120.0,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.015625
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0,
+      "pitchSemitones": 1.79
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 3.89708734,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 64.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zaad": {
+    "id": "zaad",
+    "trackId": "tab",
+    "name": "Muck v2 4-Ebm - Gritty [2023-04-26 202341]",
+    "startBeat": 64.0,
+    "lengthBeats": 64.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/Muck v2 4-Ebm - Gritty [2023-04-26 202341].aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 2304000,
+      "timeStretchMode": "Signalsmith",
+      "sourceBpm": 120.0,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.015625
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0,
+      "pitchSemitones": 12.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 3.89708734,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 16.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zaae": {
+    "id": "zaae",
+    "trackId": "tab",
+    "name": "Muck v2 4-Ebm - Gritty [2023-04-26 202341]",
+    "startBeat": 192.0,
+    "lengthBeats": 160.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/Muck v2 4-Ebm - Gritty [2023-04-26 202341].aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 2304000,
+      "timeStretchMode": "Signalsmith",
+      "sourceBpm": 120.0,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.015625
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0,
+      "pitchSemitones": 12.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 3.89708734,
+    "fadeInBeats": 0.008000072843822844,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 16.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zaaf": {
+    "id": "zaaf",
+    "trackId": "tab",
+    "name": "Muck v2 4-Ebm - Gritty [2023-04-26 202341]",
+    "startBeat": 480.0,
+    "lengthBeats": 64.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/Muck v2 4-Ebm - Gritty [2023-04-26 202341].aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 2304000,
+      "timeStretchMode": "Signalsmith",
+      "sourceBpm": 120.0,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.015625
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0,
+      "pitchSemitones": 24.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 6.97944832,
+    "fadeInBeats": 0.008000072843822844,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 2.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.06669999659061432,
+      "mode": "sixteenth"
+    }
+  },
+  "zaag": {
+    "id": "zaag",
+    "trackId": "tac",
+    "name": "Muck v2 4-Ebm - Gritty [2023-04-26 202341]",
+    "startBeat": 64.0,
+    "lengthBeats": 64.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/Muck v2 4-Ebm - Gritty [2023-04-26 202341].aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 2304000,
+      "timeStretchMode": "Signalsmith",
+      "sourceBpm": 120.0,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.015625
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 3.89708734,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 16.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zaah": {
+    "id": "zaah",
+    "trackId": "tac",
+    "name": "Muck v2 4-Ebm - Gritty [2023-04-26 202341]",
+    "startBeat": 192.0,
+    "lengthBeats": 160.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/Muck v2 4-Ebm - Gritty [2023-04-26 202341].aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 2304000,
+      "timeStretchMode": "Signalsmith",
+      "sourceBpm": 120.0,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.015625
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 3.89708734,
+    "fadeInBeats": 0.008000072843822844,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 16.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zaai": {
+    "id": "zaai",
+    "trackId": "tac",
+    "name": "Muck v2 4-Ebm - Gritty [2023-04-26 202341]",
+    "startBeat": 416.0,
+    "lengthBeats": 128.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/Muck v2 4-Ebm - Gritty [2023-04-26 202341].aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 2304000,
+      "timeStretchMode": "Signalsmith",
+      "sourceBpm": 120.0,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.015625
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 3.89708734,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 16.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zaaj": {
+    "id": "zaaj",
+    "trackId": "tad",
+    "name": "5-Monoment Bass - clip",
+    "startBeat": 48.0,
+    "lengthBeats": 80.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Midi",
+      "notes": [
+        {
+          "id": "cszddk",
+          "note": 53,
+          "velocity": 100,
+          "beat": 0.0,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "sjzebt",
+          "note": 41,
+          "velocity": 100,
+          "beat": 0.25,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "toxegy",
+          "note": 53,
+          "velocity": 100,
+          "beat": 0.5,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "jwiceg",
+          "note": 41,
+          "velocity": 100,
+          "beat": 0.75,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "gaxkxs",
+          "note": 41,
+          "velocity": 100,
+          "beat": 1.0,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "uvkjgz",
+          "note": 53,
+          "velocity": 100,
+          "beat": 1.25,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "cowbdv",
+          "note": 41,
+          "velocity": 100,
+          "beat": 1.5,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "oaxptv",
+          "note": 53,
+          "velocity": 100,
+          "beat": 1.75,
+          "durationBeats": 0.25,
+          "channel": 0
+        }
+      ]
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 1.0,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 2.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zaak": {
+    "id": "zaak",
+    "trackId": "tad",
+    "name": "5-Monoment Bass - clip",
+    "startBeat": 160.0,
+    "lengthBeats": 192.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Midi",
+      "notes": [
+        {
+          "id": "ltgpgh",
+          "note": 53,
+          "velocity": 100,
+          "beat": 0.0,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "dzclww",
+          "note": 41,
+          "velocity": 100,
+          "beat": 0.25,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "nnqgzi",
+          "note": 53,
+          "velocity": 100,
+          "beat": 0.5,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "yiesxl",
+          "note": 41,
+          "velocity": 100,
+          "beat": 0.75,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "ibxuyn",
+          "note": 41,
+          "velocity": 100,
+          "beat": 1.0,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "trjrkj",
+          "note": 53,
+          "velocity": 100,
+          "beat": 1.25,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "hbywif",
+          "note": 41,
+          "velocity": 100,
+          "beat": 1.5,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "tfykeo",
+          "note": 53,
+          "velocity": 100,
+          "beat": 1.75,
+          "durationBeats": 0.25,
+          "channel": 0
+        }
+      ]
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 1.0,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 2.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zaal": {
+    "id": "zaal",
+    "trackId": "tad",
+    "name": "5-Monoment Bass - clip",
+    "startBeat": 416.0,
+    "lengthBeats": 160.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Midi",
+      "notes": [
+        {
+          "id": "oxkgev",
+          "note": 53,
+          "velocity": 100,
+          "beat": 0.0,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "dxeceo",
+          "note": 41,
+          "velocity": 100,
+          "beat": 0.25,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "scndhq",
+          "note": 53,
+          "velocity": 100,
+          "beat": 0.5,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "apadet",
+          "note": 41,
+          "velocity": 100,
+          "beat": 0.75,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "misqgz",
+          "note": 41,
+          "velocity": 100,
+          "beat": 1.0,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "ofevfm",
+          "note": 53,
+          "velocity": 100,
+          "beat": 1.25,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "lzgfjo",
+          "note": 41,
+          "velocity": 100,
+          "beat": 1.5,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "ciaakc",
+          "note": 53,
+          "velocity": 100,
+          "beat": 1.75,
+          "durationBeats": 0.25,
+          "channel": 0
+        }
+      ]
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 1.0,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 2.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zaam": {
+    "id": "zaam",
+    "trackId": "tae",
+    "name": "6-Surge XT - clip",
+    "startBeat": 0.0,
+    "lengthBeats": 128.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Midi",
+      "notes": [
+        {
+          "id": "sjosnf",
+          "note": 39,
+          "velocity": 100,
+          "beat": 0.0,
+          "durationBeats": 8.0,
+          "channel": 0
+        }
+      ]
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 1.0,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 8.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zaan": {
+    "id": "zaan",
+    "trackId": "tae",
+    "name": "6-Surge XT - clip",
+    "startBeat": 160.0,
+    "lengthBeats": 254.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Midi",
+      "notes": [
+        {
+          "id": "qjaecx",
+          "note": 39,
+          "velocity": 100,
+          "beat": 0.0,
+          "durationBeats": 8.0,
+          "channel": 0
+        }
+      ]
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 1.0,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 8.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zaao": {
+    "id": "zaao",
+    "trackId": "tae",
+    "name": "6-Surge XT - clip",
+    "startBeat": 416.0,
+    "lengthBeats": 192.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Midi",
+      "notes": [
+        {
+          "id": "fnknnx",
+          "note": 39,
+          "velocity": 100,
+          "beat": 0.0,
+          "durationBeats": 8.0,
+          "channel": 0
+        }
+      ]
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 1.0,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 8.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zaap": {
+    "id": "zaap",
+    "trackId": "taf",
+    "name": "Muck v2 Percussion",
+    "startBeat": 64.0,
+    "lengthBeats": 96.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/Muck v2 Percussion.aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 2304000,
+      "timeStretchMode": "Beats",
+      "sourceBpm": 120.0,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.015625
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0,
+      "pitchSemitones": 2.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 3.89708734,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 64.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zaaq": {
+    "id": "zaaq",
+    "trackId": "taf",
+    "name": "Muck v2 Percussion",
+    "startBeat": 160.0,
+    "lengthBeats": 184.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/Muck v2 Percussion.aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 2304000,
+      "timeStretchMode": "Beats",
+      "sourceBpm": 120.0,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.015625
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0,
+      "pitchSemitones": 2.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 3.89708734,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 64.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zaar": {
+    "id": "zaar",
+    "trackId": "taf",
+    "name": "Muck v2 Percussion",
+    "startBeat": 400.0,
+    "lengthBeats": 14.0,
+    "offsetBeats": 48.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/Muck v2 Percussion.aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 2304000,
+      "timeStretchMode": "Beats",
+      "sourceBpm": 120.0,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.015625
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0,
+      "pitchSemitones": 2.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 3.89708734,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": false,
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zaas": {
+    "id": "zaas",
+    "trackId": "taf",
+    "name": "Muck v2 Percussion",
+    "startBeat": 416.0,
+    "lengthBeats": 144.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/Muck v2 Percussion.aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 2304000,
+      "timeStretchMode": "Beats",
+      "sourceBpm": 120.0,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.015625
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0,
+      "pitchSemitones": 2.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 3.89708734,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 64.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zaat": {
+    "id": "zaat",
+    "trackId": "tag",
+    "name": "Muck v2 Percussion",
+    "startBeat": 64.0,
+    "lengthBeats": 96.0,
+    "offsetBeats": 32.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/Muck v2 Percussion.aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 2304000,
+      "timeStretchMode": "Beats",
+      "sourceBpm": 120.0,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.015625
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0,
+      "pitchSemitones": 2.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 3.89708734,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 32.0,
+      "endBeats": 48.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.06669999659061432,
+      "mode": "sixteenth"
+    }
+  },
+  "zaau": {
+    "id": "zaau",
+    "trackId": "tag",
+    "name": "Muck v2 Percussion",
+    "startBeat": 160.0,
+    "lengthBeats": 184.0,
+    "offsetBeats": 32.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/Muck v2 Percussion.aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 2304000,
+      "timeStretchMode": "Beats",
+      "sourceBpm": 120.0,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.015625
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0,
+      "pitchSemitones": 2.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 3.89708734,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 32.0,
+      "endBeats": 48.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.06669999659061432,
+      "mode": "sixteenth"
+    }
+  },
+  "zaav": {
+    "id": "zaav",
+    "trackId": "tag",
+    "name": "Muck v2 Percussion",
+    "startBeat": 400.0,
+    "lengthBeats": 14.0,
+    "offsetBeats": 48.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/Muck v2 Percussion.aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 2304000,
+      "timeStretchMode": "Beats",
+      "sourceBpm": 120.0,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.015625
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0,
+      "pitchSemitones": 2.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 3.89708734,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": false,
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zaaw": {
+    "id": "zaaw",
+    "trackId": "tag",
+    "name": "Muck v2 Percussion",
+    "startBeat": 448.0,
+    "lengthBeats": 112.0,
+    "offsetBeats": 32.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/Muck v2 Percussion.aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 2304000,
+      "timeStretchMode": "Beats",
+      "sourceBpm": 120.0,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.015625
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0,
+      "pitchSemitones": 2.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 3.89708734,
+    "fadeInBeats": 0.008000072843822844,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 64.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zaax": {
+    "id": "zaax",
+    "trackId": "tag",
+    "name": "Muck v2 Percussion",
+    "startBeat": 608.0,
+    "lengthBeats": 48.0,
+    "offsetBeats": 32.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/Muck v2 Percussion.aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 2304000,
+      "timeStretchMode": "Beats",
+      "sourceBpm": 120.0,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.015625
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0,
+      "pitchSemitones": 2.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 1.88402414,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.008000072843822844,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 32.0,
+      "endBeats": 48.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.06669999659061432,
+      "mode": "sixteenth"
+    }
+  },
+  "zaay": {
+    "id": "zaay",
+    "trackId": "tah",
+    "name": "Muck v2 Audio-1",
+    "startBeat": 31.875,
+    "lengthBeats": 128.125,
+    "offsetBeats": 31.875,
+    "source": {
+      "type": "Audio",
+      "path": "samples/Muck v2 Audio-1.aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 2304000,
+      "timeStretchMode": "Beats",
+      "sourceBpm": 120.0,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.015625
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 3.18556905,
+    "fadeInBeats": 0.3322471799034299,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 64.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zaaz": {
+    "id": "zaaz",
+    "trackId": "tah",
+    "name": "Muck v2 Audio-1",
+    "startBeat": 160.0,
+    "lengthBeats": 184.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/Muck v2 Audio-1.aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 2304000,
+      "timeStretchMode": "Beats",
+      "sourceBpm": 120.0,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.015625
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 3.18556905,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 64.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zaba": {
+    "id": "zaba",
+    "trackId": "tah",
+    "name": "Muck v2 Audio-1",
+    "startBeat": 384.0,
+    "lengthBeats": 30.0,
+    "offsetBeats": 32.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/Muck v2 Audio-1.aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 2304000,
+      "timeStretchMode": "Beats",
+      "sourceBpm": 120.0,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.015625
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 2.53038812,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": false,
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zabb": {
+    "id": "zabb",
+    "trackId": "tah",
+    "name": "Muck v2 Audio-1",
+    "startBeat": 476.0,
+    "lengthBeats": 148.0,
+    "offsetBeats": 60.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/Muck v2 Audio-1.aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 2304000,
+      "timeStretchMode": "Beats",
+      "sourceBpm": 120.0,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.015625
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 3.18556905,
+    "fadeInBeats": 4.0,
+    "fadeOutBeats": 16.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 64.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zabc": {
+    "id": "zabc",
+    "trackId": "tah",
+    "name": "Muck v2 Audio-1",
+    "startBeat": 624.0,
+    "lengthBeats": 32.0,
+    "offsetBeats": 16.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/Muck v2 Audio-1.aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 2304000,
+      "timeStretchMode": "Beats",
+      "sourceBpm": 120.0,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.015625
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 3.18556905,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": false,
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zabd": {
+    "id": "zabd",
+    "trackId": "tai",
+    "name": "Muck v2 Audio-3",
+    "startBeat": 160.0,
+    "lengthBeats": 184.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/Muck v2 Audio-3.aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 2304000,
+      "timeStretchMode": "Signalsmith",
+      "sourceBpm": 120.0,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.015625
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 3.89708734,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 96.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zabe": {
+    "id": "zabe",
+    "trackId": "tai",
+    "name": "Muck v2 Audio-3",
+    "startBeat": 352.0,
+    "lengthBeats": 64.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/Muck v2 Audio-3.aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 2304000,
+      "timeStretchMode": "Signalsmith",
+      "sourceBpm": 120.0,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.015625
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 3.89708734,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": false,
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zabf": {
+    "id": "zabf",
+    "trackId": "tai",
+    "name": "Muck v2 Audio-3",
+    "startBeat": 416.0,
+    "lengthBeats": 144.0,
+    "offsetBeats": 64.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/Muck v2 Audio-3.aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 2304000,
+      "timeStretchMode": "Signalsmith",
+      "sourceBpm": 120.0,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.015625
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 3.89708734,
+    "fadeInBeats": 0.008000072843822844,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 96.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zabg": {
+    "id": "zabg",
+    "trackId": "taj",
+    "name": "Muck v2 Ebm Pad",
+    "startBeat": 96.0,
+    "lengthBeats": 64.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/Muck v2 Ebm Pad.aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 2304000,
+      "timeStretchMode": "Signalsmith",
+      "sourceBpm": 120.0,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.015625
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 3.89708734,
+    "fadeInBeats": 47.64191823801199,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": false,
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zabh": {
+    "id": "zabh",
+    "trackId": "taj",
+    "name": "Muck v2 Ebm Pad",
+    "startBeat": 160.0,
+    "lengthBeats": 256.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/Muck v2 Ebm Pad.aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 2304000,
+      "timeStretchMode": "Signalsmith",
+      "sourceBpm": 120.0,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.015625
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 3.89708734,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 96.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zabi": {
+    "id": "zabi",
+    "trackId": "taj",
+    "name": "Muck v2 Ebm Pad",
+    "startBeat": 480.0,
+    "lengthBeats": 144.0,
+    "offsetBeats": 32.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/Muck v2 Ebm Pad.aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 2304000,
+      "timeStretchMode": "Signalsmith",
+      "sourceBpm": 120.0,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.015625
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 3.89708734,
+    "fadeInBeats": 0.008000072843822844,
+    "fadeOutBeats": 27.94105946137196,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 96.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zabj": {
+    "id": "zabj",
+    "trackId": "tak",
+    "name": "Muck v2 Audio-2",
+    "startBeat": 160.0,
+    "lengthBeats": 184.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/Muck v2 Audio-2.aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 2304000,
+      "timeStretchMode": "Signalsmith",
+      "sourceBpm": 120.0,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.015625
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 3.89708734,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.008000072843822844,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 96.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zabk": {
+    "id": "zabk",
+    "trackId": "tak",
+    "name": "Muck v2 Audio-2",
+    "startBeat": 448.0,
+    "lengthBeats": 128.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/Muck v2 Audio-2.aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 2304000,
+      "timeStretchMode": "Signalsmith",
+      "sourceBpm": 120.0,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.015625
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 3.89708734,
+    "fadeInBeats": 0.008000072843822844,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 96.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zabl": {
+    "id": "zabl",
+    "trackId": "tal",
+    "name": "Muck v2 17-Cm - Scattered [2023-04-26 204941]",
+    "startBeat": 112.0,
+    "lengthBeats": 48.0,
+    "offsetBeats": 48.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/Muck v2 17-Cm - Scattered [2023-04-26 204941].aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 2304000,
+      "timeStretchMode": "Signalsmith",
+      "sourceBpm": 120.0,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.015625
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 3.89708734,
+    "fadeInBeats": 16.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 64.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zabm": {
+    "id": "zabm",
+    "trackId": "tal",
+    "name": "Muck v2 17-Cm - Scattered [2023-04-26 204941]",
+    "startBeat": 160.0,
+    "lengthBeats": 184.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/Muck v2 17-Cm - Scattered [2023-04-26 204941].aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 2304000,
+      "timeStretchMode": "Signalsmith",
+      "sourceBpm": 120.0,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.015625
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 3.89708734,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.008000072843822844,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 64.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zabn": {
+    "id": "zabn",
+    "trackId": "tal",
+    "name": "Muck v2 17-Cm - Scattered [2023-04-26 204941]",
+    "startBeat": 480.0,
+    "lengthBeats": 80.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/Muck v2 17-Cm - Scattered [2023-04-26 204941].aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 2304000,
+      "timeStretchMode": "Signalsmith",
+      "sourceBpm": 120.0,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.015625
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 3.89708734,
+    "fadeInBeats": 0.008000072843822844,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 64.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zaca": {
+    "id": "zaca",
+    "trackId": "tap",
+    "name": "21-guitar_A4_very-long_piano_normal - clip",
+    "startBeat": 288.0,
+    "lengthBeats": 56.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Midi",
+      "notes": [
+        {
+          "id": "fwigip",
+          "note": 53,
+          "velocity": 100,
+          "beat": 0.006069711538461539,
+          "durationBeats": 0.746901535964036,
+          "channel": 0
+        },
+        {
+          "id": "xfeter",
+          "note": 53,
+          "velocity": 74,
+          "beat": 0.7529712475024976,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "ubjlbv",
+          "note": 53,
+          "velocity": 99,
+          "beat": 1.504810814185814,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "sbkvoi",
+          "note": 51,
+          "velocity": 93,
+          "beat": 2.253086756993007,
+          "durationBeats": 0.746981404012654,
+          "channel": 0
+        },
+        {
+          "id": "jkwcyj",
+          "note": 51,
+          "velocity": 101,
+          "beat": 3.000068161005661,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "gwkvnm",
+          "note": 47,
+          "velocity": 82,
+          "beat": 4.002098422410922,
+          "durationBeats": 0.7426287254412255,
+          "channel": 0
+        },
+        {
+          "id": "heuzrs",
+          "note": 47,
+          "velocity": 75,
+          "beat": 4.7447271478521476,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "cggbcz",
+          "note": 39,
+          "velocity": 95,
+          "beat": 5.501143908175158,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "ugwucn",
+          "note": 41,
+          "velocity": 118,
+          "beat": 6.249826735764236,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "rtrdbl",
+          "note": 46,
+          "velocity": 95,
+          "beat": 6.994077537046287,
+          "durationBeats": 0.75,
+          "channel": 0
+        }
+      ]
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 1.0,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 8.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.06639999896287918,
+      "mode": "eighth"
+    }
+  },
+  "zacb": {
+    "id": "zacb",
+    "trackId": "tap",
+    "name": "21-guitar_A4_very-long_piano_normal - clip",
+    "startBeat": 344.0,
+    "lengthBeats": 8.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Midi",
+      "notes": [
+        {
+          "id": "cgujdy",
+          "note": 53,
+          "velocity": 100,
+          "beat": 0.0,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "awitds",
+          "note": 53,
+          "velocity": 74,
+          "beat": 0.75,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "tbsqkw",
+          "note": 53,
+          "velocity": 99,
+          "beat": 1.5,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "krfcfl",
+          "note": 51,
+          "velocity": 93,
+          "beat": 2.25,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "ddxyrf",
+          "note": 51,
+          "velocity": 101,
+          "beat": 3.0,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "bvqiit",
+          "note": 47,
+          "velocity": 82,
+          "beat": 4.0,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "scywfc",
+          "note": 47,
+          "velocity": 75,
+          "beat": 4.75,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "ugctbj",
+          "note": 39,
+          "velocity": 95,
+          "beat": 5.5,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "wbakpl",
+          "note": 39,
+          "velocity": 118,
+          "beat": 6.25,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "guyrmc",
+          "note": 39,
+          "velocity": 95,
+          "beat": 7.0,
+          "durationBeats": 0.75,
+          "channel": 0
+        }
+      ]
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 1.0,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": false,
+    "reversed": false,
+    "swing": {
+      "amount": 0.06639999896287918,
+      "mode": "eighth"
+    }
+  },
+  "zacc": {
+    "id": "zacc",
+    "trackId": "tap",
+    "name": "21-guitar_A4_very-long_piano_normal - clip",
+    "startBeat": 416.0,
+    "lengthBeats": 56.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Midi",
+      "notes": [
+        {
+          "id": "nuymko",
+          "note": 53,
+          "velocity": 100,
+          "beat": 0.002835185647685648,
+          "durationBeats": 0.747071158008658,
+          "channel": 0
+        },
+        {
+          "id": "wlerdy",
+          "note": 53,
+          "velocity": 74,
+          "beat": 0.7499063436563437,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "vdicwe",
+          "note": 53,
+          "velocity": 99,
+          "beat": 1.5044536192973692,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "bryinp",
+          "note": 51,
+          "velocity": 93,
+          "beat": 2.250435501998002,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "eozagy",
+          "note": 51,
+          "velocity": 101,
+          "beat": 3.0019204753579753,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "rsycmj",
+          "note": 47,
+          "velocity": 82,
+          "beat": 3.999134199134199,
+          "durationBeats": 0.7481469051781552,
+          "channel": 0
+        },
+        {
+          "id": "yhqmyw",
+          "note": 47,
+          "velocity": 75,
+          "beat": 4.747281104312354,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "hbtljw",
+          "note": 39,
+          "velocity": 95,
+          "beat": 5.495292728105228,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "ozvicl",
+          "note": 41,
+          "velocity": 118,
+          "beat": 6.250754453879454,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "xiqbey",
+          "note": 46,
+          "velocity": 95,
+          "beat": 7.002608069014319,
+          "durationBeats": 0.75,
+          "channel": 0
+        }
+      ]
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 1.0,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 8.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.06639999896287918,
+      "mode": "eighth"
+    }
+  },
+  "zacd": {
+    "id": "zacd",
+    "trackId": "tap",
+    "name": "21-guitar_A4_very-long_piano_normal - clip",
+    "startBeat": 472.0,
+    "lengthBeats": 8.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Midi",
+      "notes": [
+        {
+          "id": "ixergr",
+          "note": 53,
+          "velocity": 100,
+          "beat": 0.0,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "kbymig",
+          "note": 53,
+          "velocity": 74,
+          "beat": 0.75,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "hjofun",
+          "note": 53,
+          "velocity": 99,
+          "beat": 1.5,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "dszsgu",
+          "note": 51,
+          "velocity": 93,
+          "beat": 2.25,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "gfseha",
+          "note": 51,
+          "velocity": 101,
+          "beat": 3.0,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "wmkwja",
+          "note": 47,
+          "velocity": 82,
+          "beat": 4.0,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "wctucm",
+          "note": 47,
+          "velocity": 75,
+          "beat": 4.75,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "gojxyq",
+          "note": 39,
+          "velocity": 95,
+          "beat": 5.5,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "piignk",
+          "note": 39,
+          "velocity": 118,
+          "beat": 6.25,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "qnhldj",
+          "note": 39,
+          "velocity": 95,
+          "beat": 7.0,
+          "durationBeats": 0.75,
+          "channel": 0
+        }
+      ]
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 1.0,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": false,
+    "reversed": false,
+    "swing": {
+      "amount": 0.06639999896287918,
+      "mode": "eighth"
+    }
+  },
+  "zace": {
+    "id": "zace",
+    "trackId": "tap",
+    "name": "21-guitar_A4_very-long_piano_normal - clip",
+    "startBeat": 480.0,
+    "lengthBeats": 24.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Midi",
+      "notes": [
+        {
+          "id": "wvowum",
+          "note": 53,
+          "velocity": 100,
+          "beat": 0.0008054445554445555,
+          "durationBeats": 0.7429742132867133,
+          "channel": 0
+        },
+        {
+          "id": "gkudzf",
+          "note": 53,
+          "velocity": 74,
+          "beat": 0.7437796578421578,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "soulzt",
+          "note": 53,
+          "velocity": 99,
+          "beat": 1.5044411317848818,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "gnmxxx",
+          "note": 51,
+          "velocity": 93,
+          "beat": 2.246131993006993,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "poiocx",
+          "note": 51,
+          "velocity": 101,
+          "beat": 3.00241087037962,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "gjiwlg",
+          "note": 47,
+          "velocity": 82,
+          "beat": 4.002356757825508,
+          "durationBeats": 0.7459644522144522,
+          "channel": 0
+        },
+        {
+          "id": "dpikdk",
+          "note": 47,
+          "velocity": 75,
+          "beat": 4.74832121003996,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "meuebr",
+          "note": 39,
+          "velocity": 95,
+          "beat": 5.504496284965035,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "zrxvkf",
+          "note": 41,
+          "velocity": 118,
+          "beat": 6.254349556693307,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "vdbnco",
+          "note": 46,
+          "velocity": 95,
+          "beat": 6.995269834332334,
+          "durationBeats": 0.75,
+          "channel": 0
+        }
+      ]
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 1.0,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 8.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.06639999896287918,
+      "mode": "eighth"
+    }
+  },
+  "zacf": {
+    "id": "zacf",
+    "trackId": "tap",
+    "name": "21-guitar_A4_very-long_piano_normal - clip",
+    "startBeat": 504.0,
+    "lengthBeats": 8.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Midi",
+      "notes": [
+        {
+          "id": "oroess",
+          "note": 53,
+          "velocity": 100,
+          "beat": 0.0,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "hhqoss",
+          "note": 53,
+          "velocity": 74,
+          "beat": 0.75,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "macidx",
+          "note": 53,
+          "velocity": 99,
+          "beat": 1.5,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "blxfnf",
+          "note": 51,
+          "velocity": 93,
+          "beat": 2.25,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "qogake",
+          "note": 51,
+          "velocity": 101,
+          "beat": 3.0,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "zoylek",
+          "note": 47,
+          "velocity": 82,
+          "beat": 4.0,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "gvjscr",
+          "note": 47,
+          "velocity": 75,
+          "beat": 4.75,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "hhyqnj",
+          "note": 39,
+          "velocity": 95,
+          "beat": 5.5,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "nfqwjr",
+          "note": 39,
+          "velocity": 118,
+          "beat": 6.25,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "beyzcr",
+          "note": 39,
+          "velocity": 95,
+          "beat": 7.0,
+          "durationBeats": 0.75,
+          "channel": 0
+        }
+      ]
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 1.0,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": false,
+    "reversed": false,
+    "swing": {
+      "amount": 0.06639999896287918,
+      "mode": "eighth"
+    }
+  },
+  "zacg": {
+    "id": "zacg",
+    "trackId": "tap",
+    "name": "21-guitar_A4_very-long_piano_normal - clip",
+    "startBeat": 512.0,
+    "lengthBeats": 40.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Midi",
+      "notes": [
+        {
+          "id": "edrcuu",
+          "note": 53,
+          "velocity": 100,
+          "beat": 0.0007214140026640027,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "yjwend",
+          "note": 53,
+          "velocity": 99,
+          "beat": 1.5,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "kmnelu",
+          "note": 51,
+          "velocity": 93,
+          "beat": 2.25,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "mxgqgv",
+          "note": 51,
+          "velocity": 101,
+          "beat": 3.0,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "ekedfi",
+          "note": 47,
+          "velocity": 82,
+          "beat": 4.0,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "drknsm",
+          "note": 47,
+          "velocity": 75,
+          "beat": 4.75,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "rxdunj",
+          "note": 39,
+          "velocity": 95,
+          "beat": 5.5,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "hnahyv",
+          "note": 41,
+          "velocity": 118,
+          "beat": 6.25,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "xkqqjg",
+          "note": 46,
+          "velocity": 95,
+          "beat": 7.0,
+          "durationBeats": 0.75,
+          "channel": 0
+        }
+      ]
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 1.0,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 8.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.06639999896287918,
+      "mode": "eighth"
+    }
+  },
+  "zach": {
+    "id": "zach",
+    "trackId": "tap",
+    "name": "21-guitar_A4_very-long_piano_normal - clip",
+    "startBeat": 552.0,
+    "lengthBeats": 8.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Midi",
+      "notes": [
+        {
+          "id": "bfdtut",
+          "note": 53,
+          "velocity": 100,
+          "beat": 0.0,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "ksrirt",
+          "note": 53,
+          "velocity": 74,
+          "beat": 0.75,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "abeqtn",
+          "note": 53,
+          "velocity": 99,
+          "beat": 1.5,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "kgggip",
+          "note": 51,
+          "velocity": 93,
+          "beat": 2.25,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "uorerf",
+          "note": 51,
+          "velocity": 101,
+          "beat": 3.0,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "wycbog",
+          "note": 47,
+          "velocity": 82,
+          "beat": 4.0,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "xpjkrd",
+          "note": 47,
+          "velocity": 75,
+          "beat": 4.75,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "hyvpid",
+          "note": 39,
+          "velocity": 95,
+          "beat": 5.5,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "sctfyr",
+          "note": 39,
+          "velocity": 118,
+          "beat": 6.25,
+          "durationBeats": 0.75,
+          "channel": 0
+        },
+        {
+          "id": "rxbeka",
+          "note": 39,
+          "velocity": 95,
+          "beat": 7.0,
+          "durationBeats": 0.75,
+          "channel": 0
+        }
+      ]
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 1.0,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": false,
+    "reversed": false,
+    "swing": {
+      "amount": 0.06639999896287918,
+      "mode": "eighth"
+    }
+  },
+  "zaci": {
+    "id": "zaci",
+    "trackId": "tar",
+    "name": "Cm - Tunis [2023-04-26 202058]",
+    "startBeat": 0.0,
+    "lengthBeats": 624.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Audio",
+      "path": "samples/Cm - Tunis [2023-04-26 202058].aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 1562035,
+      "timeStretchMode": "Beats",
+      "sourceBpm": 117.99991677523231,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 64.0,
+            "secs": 32.54239583333333
+          },
+          {
+            "beat": 64.03125,
+            "secs": 32.55828567504883
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 1.0,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 64.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zacj": {
+    "id": "zacj",
+    "trackId": "tas",
+    "name": "Gm - Rain [2023-04-26 202012]",
+    "startBeat": 0.0,
+    "lengthBeats": 299.1249893335831,
+    "offsetBeats": 0.8750106436510873,
+    "source": {
+      "type": "Audio",
+      "path": "samples/Gm - Rain [2023-04-26 202012].aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 5760000,
+      "timeStretchMode": "Beats",
+      "sourceBpm": 149.99999999999986,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.35000425746043523
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.36250425746043524
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 1.0,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": false,
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zack": {
+    "id": "zack",
+    "trackId": "tas",
+    "name": "Gm - Rain [2023-04-26 202012]",
+    "startBeat": 299.1249893335831,
+    "lengthBeats": 299.1249893335831,
+    "offsetBeats": 0.8750106436510873,
+    "source": {
+      "type": "Audio",
+      "path": "samples/Gm - Rain [2023-04-26 202012].aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 5760000,
+      "timeStretchMode": "Beats",
+      "sourceBpm": 149.99999999999986,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.35000425746043523
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.36250425746043524
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 1.0,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": false,
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  }
+}

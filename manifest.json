@@ -1,0 +1,58 @@
+{
+  "samples/Cm - Tunis [2023-04-26 202058].aif": {
+    "sha256": "2448bfe54fbf49b797b7be1d7289af4c140b479284a5ea3eebb8ae15eff2fbcc",
+    "bytes": 6248194,
+    "external": true
+  },
+  "samples/Gm - Rain [2023-04-26 202012].aif": {
+    "sha256": "76629a7dcc1bb1f00897afd8c4e48da93e4ffa24fa63fec4f7c3da8f77515ea9",
+    "bytes": 23040054,
+    "external": true
+  },
+  "samples/Muck v2 17-Cm - Scattered [2023-04-26 204941].aif": {
+    "sha256": "88a485b8bc30135e48a02ff0dc49b9d3b1c00e4d684e634a6d609b62b81a38d2",
+    "bytes": 9216054,
+    "external": true
+  },
+  "samples/Muck v2 4-Ebm - Gritty [2023-04-26 202341].aif": {
+    "sha256": "007f7b01d243f3ae0ec4fb0875ce02e4a8f36ccf1de7c54c4b54140c6c2a2114",
+    "bytes": 9216054,
+    "external": true
+  },
+  "samples/Muck v2 Audio-1.aif": {
+    "sha256": "de943e2dd44603718285441209e0eeea234ff216c20cf81ef34d762eb80d097b",
+    "bytes": 9216054,
+    "external": true
+  },
+  "samples/Muck v2 Audio-2.aif": {
+    "sha256": "5f0088bc310dc428418b21cdc66ce97a88365ac6c3a1c503cb1811ea7233c14f",
+    "bytes": 9216054,
+    "external": true
+  },
+  "samples/Muck v2 Audio-3.aif": {
+    "sha256": "e2a78b5a62169381c85dc7f66863fbd5e752d78e37d27965a9173d06a5c0b698",
+    "bytes": 9216054,
+    "external": true
+  },
+  "samples/Muck v2 Ebm Pad.aif": {
+    "sha256": "9a7bd26a8faec6380925dcaff1f90a0bd3db2cf016752a0e88784561e8c00d5e",
+    "bytes": 9216054,
+    "external": true
+  },
+  "samples/Muck v2 Kick.aif": {
+    "sha256": "01c66d27c31d44da674a403110632b957b0fe8994e5cd93dee3ce32e7c10ea0b",
+    "bytes": 9216054,
+    "external": true
+  },
+  "samples/Muck v2 Percussion.aif": {
+    "sha256": "b21ecacf93c9547d0cfb2ffb350e5c6e797ff813dd23b2dd5dfb957989982e7b",
+    "bytes": 9216054,
+    "external": true
+  },
+  "samples/guitar_A4_very-long_piano_normal.mp3": {
+    "sha256": "d34947fac5ccfbed9bedfc6c09c0da540a065c85d0ea5e3bc2babec54b555f05",
+    "bytes": 52870,
+    "external": true
+  },
+  "schemaVersion": 7
+}
